@@ -202,9 +202,9 @@ const REPOS = [
     "homepage": "",
     "language": "Kotlin",
     "color": "#A97BFF",
-    "stars": 5,
+    "stars": 6,
     "created": "2026-10-12",
-    "updated": "2026-11-27",
+    "updated": "2026-11-29",
     "icon": "🤖",
     "image": "https://repository-images.githubusercontent.com/1416246712/1b095947-da12-4062-be92-d4f059bb98dc"
   },
@@ -410,9 +410,9 @@ const REPOS = [
     "homepage": "",
     "language": "Kotlin",
     "color": "#A97BFF",
-    "stars": 0,
+    "stars": 1,
     "created": "2026-11-24",
-    "updated": "2026-11-24",
+    "updated": "2026-11-29",
     "icon": "📱",
     "image": "https://repository-images.githubusercontent.com/1470777835/dc16e7e6-d636-4c79-b598-34132350a6f8"
   }
