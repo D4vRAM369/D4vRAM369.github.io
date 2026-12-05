@@ -415,5 +415,18 @@ const REPOS = [
     "updated": "2026-11-29",
     "icon": "📱",
     "image": "https://repository-images.githubusercontent.com/1470777835/dc16e7e6-d636-4c79-b598-34132350a6f8"
+  },
+  {
+    "name": "FeedVault",
+    "description": "Save posts from X, Reddit, Instagram, TikTok, Threads, Bluesky, Mastodon and more as full offline copies on Android. No account, no tracking. 🇪🇸 Guarda posts de redes sociales con copia completa sin conexión en Android: texto, imágenes y vídeo. Sin cuenta ni rastreo.",
+    "url": "https://github.com/D4vRAM369/FeedVault",
+    "homepage": "",
+    "language": "Kotlin",
+    "color": "#A97BFF",
+    "stars": 0,
+    "created": "2026-12-04",
+    "updated": "2026-12-05",
+    "icon": "📱",
+    "image": "https://repository-images.githubusercontent.com/1483446701/880bc3ae-6741-47ec-a6e4-a52d80e9f9c0"
   }
 ];
