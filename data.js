@@ -121,12 +121,12 @@ const REPOS = [
     "name": "annas-archive-hub",
     "description": "Self-updating domain tracker for Anna's Archive with real-time verification and IPFS publishing. Never lose access again.",
     "url": "https://github.com/D4vRAM369/annas-archive-hub",
-    "homepage": "https://bafybeidcg7ixli5ghh2sp7b2vw2pgie5qqscbyryz376m5i2fccrsglbuu.ipfs.inbrowser.link/",
+    "homepage": "https://bafybeidfujb7tuw3fduofcbdmld3276i6cwinqpxx4cmkxku5mccbgxnne.ipfs.inbrowser.link/",
     "language": "Python",
     "color": "#3572A5",
     "stars": 11,
     "created": "2026-04-09",
-    "updated": "2026-12-07",
+    "updated": "2026-12-08",
     "icon": "🗄️",
     "image": "https://github.com/user-attachments/assets/cfd41e9b-3230-4169-a1e2-b863e4d22e2d"
   },
@@ -202,9 +202,9 @@ const REPOS = [
     "homepage": "",
     "language": "Kotlin",
     "color": "#A97BFF",
-    "stars": 9,
+    "stars": 10,
     "created": "2026-10-12",
-    "updated": "2026-12-02",
+    "updated": "2026-12-07",
     "icon": "🤖",
     "image": "https://repository-images.githubusercontent.com/1416246712/1b095947-da12-4062-be92-d4f059bb98dc"
   },
@@ -423,9 +423,9 @@ const REPOS = [
     "homepage": "",
     "language": "Kotlin",
     "color": "#A97BFF",
-    "stars": 2,
+    "stars": 3,
     "created": "2026-12-04",
-    "updated": "2026-12-06",
+    "updated": "2026-12-07",
     "icon": "📱",
     "image": "https://repository-images.githubusercontent.com/1483446701/880bc3ae-6741-47ec-a6e4-a52d80e9f9c0"
   }
