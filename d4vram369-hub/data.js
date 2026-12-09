@@ -121,7 +121,7 @@ const REPOS = [
     "name": "annas-archive-hub",
     "description": "Self-updating domain tracker for Anna's Archive with real-time verification and IPFS publishing. Never lose access again.",
     "url": "https://github.com/D4vRAM369/annas-archive-hub",
-    "homepage": "https://bafybeidfujb7tuw3fduofcbdmld3276i6cwinqpxx4cmkxku5mccbgxnne.ipfs.inbrowser.link/",
+    "homepage": "https://bafybeibkxtzqc4bvfu2yqnexhqs7od2wk2wyvzohy34mmlwf7qwthhipiy.ipfs.inbrowser.link/",
     "language": "Python",
     "color": "#3572A5",
     "stars": 11,
@@ -184,14 +184,14 @@ const REPOS = [
   },
   {
     "name": "pbl-project-chronicler",
-    "description": "PBL skill for Claude Code, Codex & OpenCode: turns every dev session into learning docs (glossary, step-by-step, errors & fixes). 🇪🇸 Skill PBL para documentar tu proyecto mientras aprendes.",
+    "description": "PBL skill for Claude Code, Codex & OpenCode: turns every dev session into learning docs (glossary, step-by-step, errors & fixes). 🇮🇨 Skill PBL para documentar tu proyecto mientras aprendes.",
     "url": "https://github.com/D4vRAM369/pbl-project-chronicler",
     "homepage": "",
     "language": "HTML",
     "color": "#E34C26",
     "stars": 0,
     "created": "2026-10-01",
-    "updated": "2026-11-11",
+    "updated": "2026-12-09",
     "icon": "🤖",
     "image": "https://repository-images.githubusercontent.com/1399973309/dd1f4326-7524-4000-9f51-dd8d74e768e4"
   },
@@ -418,15 +418,28 @@ const REPOS = [
   },
   {
     "name": "FeedVault",
-    "description": "Save posts from X, Reddit, Instagram, TikTok, Threads, Bluesky, Mastodon and more as full offline copies on Android. No account, no tracking. 🇪🇸 Guarda posts de redes sociales con copia completa sin conexión en Android: texto, imágenes y vídeo. Sin cuenta ni rastreo.",
+    "description": "Save posts from X, Reddit, Instagram, TikTok, Threads, Bluesky, Mastodon and more as full offline copies on Android. No account, no tracking. 🇮🇨 Guarda posts de redes sociales con copia completa sin conexión en Android: texto, imágenes y vídeo. Sin cuenta ni rastreo.",
     "url": "https://github.com/D4vRAM369/FeedVault",
     "homepage": "",
     "language": "Kotlin",
     "color": "#A97BFF",
     "stars": 3,
     "created": "2026-12-04",
-    "updated": "2026-12-07",
+    "updated": "2026-12-09",
     "icon": "📱",
     "image": "https://repository-images.githubusercontent.com/1483446701/880bc3ae-6741-47ec-a6e4-a52d80e9f9c0"
+  },
+  {
+    "name": "spicetify-riffclick",
+    "description": "Open a Spotify track in Spotriff from the Spicetify right-click menu · EN/ES",
+    "url": "https://github.com/D4vRAM369/spicetify-riffclick",
+    "homepage": "",
+    "language": "JavaScript",
+    "color": "#F1E05A",
+    "stars": 0,
+    "created": "2026-12-09",
+    "updated": "2026-12-09",
+    "icon": "🎵✨",
+    "image": "https://raw.githubusercontent.com/D4vRAM369/spicetify-riffclick/main/assets/riffclick-demo.gif"
   }
 ];
