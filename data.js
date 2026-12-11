@@ -204,7 +204,7 @@ const REPOS = [
     "color": "#A97BFF",
     "stars": 11,
     "created": "2026-10-12",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "icon": "🤖",
     "image": "https://repository-images.githubusercontent.com/1416246712/1b095947-da12-4062-be92-d4f059bb98dc"
   },
@@ -280,9 +280,9 @@ const REPOS = [
     "homepage": "",
     "language": "Rust",
     "color": "#DEA584",
-    "stars": 0,
+    "stars": 1,
     "created": "2026-10-28",
-    "updated": "2026-11-23",
+    "updated": "2026-12-11",
     "icon": "🖥️",
     "image": "https://repository-images.githubusercontent.com/1436873640/68714e84-52e3-41e6-ac15-0190c48bec74"
   },
