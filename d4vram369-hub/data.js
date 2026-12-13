@@ -121,12 +121,12 @@ const REPOS = [
     "name": "annas-archive-hub",
     "description": "Self-updating domain tracker for Anna's Archive with real-time verification and IPFS publishing. Never lose access again.",
     "url": "https://github.com/D4vRAM369/annas-archive-hub",
-    "homepage": "https://bafybeifxig3dheljzwlnxh56lhuiaetldffr7u74pktiy4xi2fdcptrque.ipfs.inbrowser.link/",
+    "homepage": "https://bafybeigmych3hyir2u6tflkrn7o3z6oladtnoadzpiajf2a7hr5iqov2jm.ipfs.inbrowser.link/",
     "language": "Python",
     "color": "#3572A5",
     "stars": 11,
     "created": "2026-04-09",
-    "updated": "2026-12-12",
+    "updated": "2026-12-13",
     "icon": "🗄️",
     "image": "https://github.com/user-attachments/assets/cfd41e9b-3230-4169-a1e2-b863e4d22e2d"
   },
@@ -441,5 +441,18 @@ const REPOS = [
     "updated": "2026-12-09",
     "icon": "🎵✨",
     "image": "https://raw.githubusercontent.com/D4vRAM369/spicetify-riffclick/main/assets/riffclick-demo.gif"
+  },
+  {
+    "name": "Sinapsis",
+    "description": "Juego de cartas y estrategia en tiempo real sobre neurotransmisores: rompe la compuerta rival y activa sus receptores. Contra el bot o en salas online, en Web y Android. Hecho con Godot 4. Solo en español por ahora.",
+    "url": "https://github.com/D4vRAM369/Sinapsis",
+    "homepage": "https://d4vram.itch.io/sinapsis",
+    "language": "GDScript",
+    "color": "#8b949e",
+    "stars": 0,
+    "created": "2026-12-12",
+    "updated": "2026-12-12",
+    "icon": "📱",
+    "image": "https://repository-images.githubusercontent.com/1494098140/e481bb94-fc0b-449e-92d1-5dc095d93f9f"
   }
 ];
