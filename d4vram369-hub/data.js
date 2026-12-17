@@ -121,7 +121,7 @@ const REPOS = [
     "name": "annas-archive-hub",
     "description": "Self-updating domain tracker for Anna's Archive with real-time verification and IPFS publishing. Never lose access again.",
     "url": "https://github.com/D4vRAM369/annas-archive-hub",
-    "homepage": "https://bafybeieqyuafph2jvcmubdc43fcvhmrfr547txfnwhga5nihbgdcl7t2um.ipfs.inbrowser.link/",
+    "homepage": "https://bafybeiev65sxdnf64cznp7bptznar4zcrkbn4lw2uvn2gbgin4yw5hx7qe.ipfs.inbrowser.link/",
     "language": "Python",
     "color": "#3572A5",
     "stars": 11,
