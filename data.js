@@ -119,7 +119,7 @@ const REPOS = [
   },
   {
     "name": "annas-archive-hub",
-    "description": "Self-updating domain tracker for Anna's Archive with real-time verification and IPFS publishing. Never lose access again.",
+    "description": "Self-updating tracker of shadow-library mirrors (Z-Library, Libgen, Anna's Archive status) — verified every 12h, parked/fake domains filtered out, published permanently on IPFS. Bilingual EN/ES web report.",
     "url": "https://github.com/D4vRAM369/annas-archive-hub",
     "homepage": "https://d4vram369.github.io/annas-archive-hub/report.html",
     "language": "Python",
