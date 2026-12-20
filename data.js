@@ -423,9 +423,9 @@ const REPOS = [
     "homepage": "https://d4vram369.github.io/FeedVault/",
     "language": "Kotlin",
     "color": "#A97BFF",
-    "stars": 6,
+    "stars": 7,
     "created": "2026-12-04",
-    "updated": "2026-12-17",
+    "updated": "2026-12-20",
     "icon": "📱",
     "image": "https://repository-images.githubusercontent.com/1483446701/880bc3ae-6741-47ec-a6e4-a52d80e9f9c0"
   },
