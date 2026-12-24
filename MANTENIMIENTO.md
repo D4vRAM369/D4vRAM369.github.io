@@ -25,13 +25,14 @@ nombre, descripción, URL, lenguaje, color, stars, fechas, icono y banner (image
 
 ## Publicar el cambio
 
-La web vive en dos repos con el mismo contenido (dos dominios, mismo sitio):
+La web vive en un solo repo, `D4vRAM369.github.io` (remoto `root`). La subcarpeta `d4vram369-hub/`
+lleva su propia copia de `data.js` y se sirve en https://d4vram369.github.io/d4vram369-hub/:
 
 ```bash
-git add -A
+cp data.js d4vram369-hub/data.js
+git add -u
 git commit -m "Actualizar repos"
-git push origin master       # https://d4vram369.github.io/d4vram369-hub/
-git push root master:main    # https://d4vram369.github.io/
+git push root main
 ```
 
 GitHub Pages reconstruye solo tras el push (tarda ~30-60s).

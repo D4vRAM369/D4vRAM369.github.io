@@ -49,7 +49,7 @@ git diff --stat
 
 **6. Guardar y publicar**
 ```bash
-git add data.js d4vram369-hub/data.js && git commit -m "Actualizar repos" && git push root master:main
+git add -u && git commit -m "Actualizar repos" && git push root main
 ```
 
 **7. Esperar** de 1 a 5 minutos (a veces más si GitHub tiene cola) y recargar la web con `Ctrl+Shift+R`.
@@ -63,7 +63,7 @@ git add data.js d4vram369-hub/data.js && git commit -m "Actualizar repos" && git
 | No quieres que salga un repo | — | Añádelo a `EXCLUDE` en `scripts/fetch_repos.py` y en `d4vram369-hub/scripts/fetch_repos.py`, y repite los pasos 3–6 |
 | Icono que no te gusta | Se elige por palabras de la descripción (`ICON_RULES`) | Cambia la descripción del repo en GitHub (p. ej. que empiece por "Script…" → ⌨️) y repite los pasos 3–6 |
 | La web no cambia tras el push | GitHub Pages aún está desplegando | `gh run list -R D4vRAM369/D4vRAM369.github.io -L 3` y esperar a `completed success` |
-| `git push origin master` da *Repository not found* | El repo `d4vram369-hub` ya no existe en GitHub | Usa solo `git push root master:main` (el paso 6) |
+| `git push origin …` da *Repository not found* | El repo `d4vram369-hub` ya no existe en GitHub | Usa solo `git push root main` (el paso 6) |
 
 ## Probar en local antes de publicar
 
