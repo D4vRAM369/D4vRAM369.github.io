@@ -454,5 +454,18 @@ const REPOS = [
     "updated": "2026-12-12",
     "icon": "📱",
     "image": "https://repository-images.githubusercontent.com/1494098140/e481bb94-fc0b-449e-92d1-5dc095d93f9f"
+  },
+  {
+    "name": "Bloqueo400",
+    "description": "Bloquea llamadas comerciales y spam en Android por prefijo (400, 62023…) o número. Sin Internet, sin anuncios, sin leer tus contactos. | Block spam and sales calls on Android by prefix or number. No Internet permission, no ads, open source.",
+    "url": "https://github.com/D4vRAM369/Bloqueo400",
+    "homepage": "https://github.com/D4vRAM369/Bloqueo400/releases/latest",
+    "language": "Kotlin",
+    "color": "#A97BFF",
+    "stars": 0,
+    "created": "2026-12-24",
+    "updated": "2026-12-24",
+    "icon": "📱",
+    "image": "https://repository-images.githubusercontent.com/1510529135/1c9c599e-dd03-4fc4-9d8c-13be217e6e05"
   }
 ];
