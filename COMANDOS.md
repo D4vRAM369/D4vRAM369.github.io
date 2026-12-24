@@ -23,7 +23,7 @@ El workflow **Actualizar repos** (`.github/workflows/update-repos.yml`) lo hace 
 
 **1. Entrar en la carpeta de la web**
 ```bash
-cd ~/2026/Proyectos/Noviembre/D4vRAM-hub
+cd ruta/a/D4vRAM-hub
 ```
 
 **2. Traer lo último de GitHub** (por si cambiaste algo desde otro sitio)

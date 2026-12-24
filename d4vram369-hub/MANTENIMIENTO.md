@@ -16,7 +16,7 @@ Qué hacer según lo que cambie. Regla general: si no aparece en esta tabla, pro
 ## Regenerar `data.js`
 
 ```bash
-cd /home/defcon/2026/Proyectos/Noviembre/D4vRAM-hub
+cd ruta/a/D4vRAM-hub
 python3 scripts/fetch_repos.py
 ```
 
