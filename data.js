@@ -462,9 +462,9 @@ const REPOS = [
     "homepage": "https://github.com/D4vRAM369/Bloqueo400/releases/latest",
     "language": "Kotlin",
     "color": "#A97BFF",
-    "stars": 0,
+    "stars": 1,
     "created": "2026-12-24",
-    "updated": "2026-12-24",
+    "updated": "2026-12-25",
     "icon": "📱",
     "image": "https://repository-images.githubusercontent.com/1510529135/1c9c599e-dd03-4fc4-9d8c-13be217e6e05"
   }
