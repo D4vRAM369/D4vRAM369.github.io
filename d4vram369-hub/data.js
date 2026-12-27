@@ -467,5 +467,18 @@ const REPOS = [
     "updated": "2026-12-25",
     "icon": "📱",
     "image": "https://repository-images.githubusercontent.com/1510529135/1c9c599e-dd03-4fc4-9d8c-13be217e6e05"
+  },
+  {
+    "name": "D4vRAM-UpdateIt",
+    "description": "Prototipo de actualizador Android para las apps de D4vRAM con versiones en GitHub Releases.",
+    "url": "https://github.com/D4vRAM369/D4vRAM-UpdateIt",
+    "homepage": "",
+    "language": "JavaScript",
+    "color": "#F1E05A",
+    "stars": 0,
+    "created": "2026-12-27",
+    "updated": "2026-12-27",
+    "icon": "📱",
+    "image": "https://raw.githubusercontent.com/D4vRAM369/D4vRAM-UpdateIt/main/mockups/admin.png"
   }
 ];
