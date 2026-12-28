@@ -249,14 +249,14 @@ const REPOS = [
   },
   {
     "name": "AllowancePrivacy",
-    "description": "🔒 Privacy-focused Android fork of Allowance: PIN & biometric lock, hide amounts, encrypted backups, no internet. · Fork Android de Allowance centrado en la privacidad: bloqueo con PIN y huella, importes ocultos, copias cifradas, sin internet.",
+    "description": "🔒 Privacy-focused Android fork of Allowance: PIN & biometric lock, encrypted voice notes and backups, subscriptions, no internet. · Fork Android de Allowance centrado en la privacidad: PIN y huella, notas de voz y copias cifradas, suscripciones, sin internet.",
     "url": "https://github.com/D4vRAM369/AllowancePrivacy",
     "homepage": "",
     "language": "Dart",
     "color": "#00B4AB",
     "stars": 0,
     "created": "2026-10-26",
-    "updated": "2026-10-26",
+    "updated": "2026-12-27",
     "icon": "🔒",
     "image": "https://repository-images.githubusercontent.com/1434903260/1cf9b51b-6f0a-4de7-9fc7-82e2d188050c"
   },
@@ -469,16 +469,29 @@ const REPOS = [
     "image": "https://repository-images.githubusercontent.com/1510529135/1c9c599e-dd03-4fc4-9d8c-13be217e6e05"
   },
   {
-    "name": "D4vRAM-UpdateIt",
-    "description": "Prototipo de actualizador Android para las apps de D4vRAM con versiones en GitHub Releases.",
-    "url": "https://github.com/D4vRAM369/D4vRAM-UpdateIt",
+    "name": "D4vRAM-Updater",
+    "description": "Install and update D4vRAM's Android apps from GitHub Releases: verified APK signatures, changelogs and optional update alerts. No account, no root. 🇮🇨 Instala y actualiza las apps Android de D4vRAM desde GitHub Releases, con firma verificada, novedades y avisos opcionales. Sin cuenta ni root.",
+    "url": "https://github.com/D4vRAM369/D4vRAM-Updater",
     "homepage": "",
-    "language": "JavaScript",
-    "color": "#F1E05A",
+    "language": "Java",
+    "color": "#8b949e",
     "stars": 0,
-    "created": "2026-12-27",
-    "updated": "2026-12-27",
+    "created": "2026-12-28",
+    "updated": "2026-12-28",
     "icon": "📱",
-    "image": "https://raw.githubusercontent.com/D4vRAM369/D4vRAM-UpdateIt/main/mockups/admin.png"
+    "image": "https://repository-images.githubusercontent.com/1514468476/75e5f5d7-64bc-44b2-951b-38dcea45e8a9"
+  },
+  {
+    "name": "D4vRAM-Updater-labels",
+    "description": "Etiquetas públicas que muestra D4vRAM-Updater en cada app.",
+    "url": "https://github.com/D4vRAM369/D4vRAM-Updater-labels",
+    "homepage": "",
+    "language": "Python",
+    "color": "#3572A5",
+    "stars": 0,
+    "created": "2026-12-28",
+    "updated": "2026-12-28",
+    "icon": "📦",
+    "image": ""
   }
 ];
