@@ -444,14 +444,14 @@ const REPOS = [
   },
   {
     "name": "Sinapsis",
-    "description": "Juego de cartas y estrategia en tiempo real sobre neurotransmisores: rompe la compuerta rival y activa sus receptores. Contra el bot o en salas online, en Web y Android. Hecho con Godot 4. Solo en español por ahora.",
+    "description": "🇪🇸 Cartas y estrategia en tiempo real con neurotransmisores: rompe la compuerta rival y activa sus receptores. Contra bot u online. 🇬🇧 Real-time card strategy with neurotransmitters: break the rival gate and activate their receptors. Vs bot or online. Web & Android · Godot 4",
     "url": "https://github.com/D4vRAM369/Sinapsis",
     "homepage": "https://d4vram.itch.io/sinapsis",
     "language": "GDScript",
     "color": "#8b949e",
     "stars": 0,
     "created": "2026-12-12",
-    "updated": "2026-12-12",
+    "updated": "2026-12-29",
     "icon": "📱",
     "image": "https://repository-images.githubusercontent.com/1494098140/e481bb94-fc0b-449e-92d1-5dc095d93f9f"
   },
