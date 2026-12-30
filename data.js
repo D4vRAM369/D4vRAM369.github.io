@@ -280,9 +280,9 @@ const REPOS = [
     "homepage": "",
     "language": "Rust",
     "color": "#DEA584",
-    "stars": 1,
+    "stars": 2,
     "created": "2026-10-28",
-    "updated": "2026-12-11",
+    "updated": "2026-12-30",
     "icon": "🖥️",
     "image": "https://repository-images.githubusercontent.com/1436873640/68714e84-52e3-41e6-ac15-0190c48bec74"
   },
