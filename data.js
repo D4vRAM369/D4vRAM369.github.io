@@ -493,5 +493,18 @@ const REPOS = [
     "updated": "2026-12-28",
     "icon": "📦",
     "image": ""
+  },
+  {
+    "name": "Museful",
+    "description": "Hide the Meta AI and Muse buttons in WhatsApp for Android and put your own on top: encrypted notes, reminders or any app. No root, no Internet. · Tapa los botones de Meta AI y Muse en WhatsApp y pon los tuyos: notas cifradas, recordatorios o cualquier app. Sin root y sin Internet.",
+    "url": "https://github.com/D4vRAM369/Museful",
+    "homepage": "",
+    "language": "Java",
+    "color": "#8b949e",
+    "stars": 0,
+    "created": "2026-12-31",
+    "updated": "2026-12-31",
+    "icon": "🔒",
+    "image": "https://repository-images.githubusercontent.com/1519918260/96067f48-9608-44c3-811b-90bc390106f3"
   }
 ];
